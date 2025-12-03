@@ -41,7 +41,7 @@
 
 ---
 
-## 3. HTML – 
+## 3. HTML – (Professor - Felipe Ozias)
 ### Estrutura Base de uma Página
 - Tags fundamentais: `<html>`, `<head>`, `<body>`
 - Cabeçalhos, parágrafos, listas e links
